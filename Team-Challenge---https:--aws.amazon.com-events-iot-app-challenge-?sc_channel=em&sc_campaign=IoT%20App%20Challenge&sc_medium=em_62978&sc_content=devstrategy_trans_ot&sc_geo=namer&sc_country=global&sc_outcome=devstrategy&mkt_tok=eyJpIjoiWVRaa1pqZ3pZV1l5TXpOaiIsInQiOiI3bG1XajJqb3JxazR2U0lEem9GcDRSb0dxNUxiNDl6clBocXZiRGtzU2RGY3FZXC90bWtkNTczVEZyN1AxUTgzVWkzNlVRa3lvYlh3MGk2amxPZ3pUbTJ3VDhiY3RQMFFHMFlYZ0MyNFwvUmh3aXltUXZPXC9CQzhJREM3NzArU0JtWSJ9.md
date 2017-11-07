@@ -1,0 +1,6 @@
+Welcome to the ermahguardian wiki!
+
+
+Hey Guys - Can we plan for this challenge?
+
+https://aws.amazon.com/events/iot-app-challenge/?sc_channel=em&sc_campaign=IoT%20App%20Challenge&sc_medium=em_62978&sc_content=devstrategy_trans_ot&sc_geo=namer&sc_country=global&sc_outcome=devstrategy&mkt_tok=eyJpIjoiWVRaa1pqZ3pZV1l5TXpOaiIsInQiOiI3bG1XajJqb3JxazR2U0lEem9GcDRSb0dxNUxiNDl6clBocXZiRGtzU2RGY3FZXC90bWtkNTczVEZyN1AxUTgzVWkzNlVRa3lvYlh3MGk2amxPZ3pUbTJ3VDhiY3RQMFFHMFlYZ0MyNFwvUmh3aXltUXZPXC9CQzhJREM3NzArU0JtWSJ9
